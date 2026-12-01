@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/equinor/osdu-python-samples/compare/v0.1.2...v0.1.3) (2026-12-01)
+
+
+### Dependencies
+
+* bump astral-sh/setup-uv ([#13](https://github.com/equinor/osdu-python-samples/issues/13)) ([ca906de](https://github.com/equinor/osdu-python-samples/commit/ca906de0d4b90576a91512f3b529f3c211c5371e))
+
 ## [0.1.2](https://github.com/equinor/osdu-python-samples/compare/v0.1.1...v0.1.2) (2026-11-24)
 
 
