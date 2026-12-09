@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/equinor/osdu-python-samples/compare/v0.1.3...v0.1.4) (2026-12-09)
+
+
+### Dependencies
+
+* bump the github-actions group with 3 updates ([#15](https://github.com/equinor/osdu-python-samples/issues/15)) ([5b79467](https://github.com/equinor/osdu-python-samples/commit/5b794676e8a343d95b2fc07727244c590cf69539))
+
 ## [0.1.3](https://github.com/equinor/osdu-python-samples/compare/v0.1.2...v0.1.3) (2026-12-01)
 
 
